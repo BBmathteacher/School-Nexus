@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "app": "School Nexus",
+  "repository": "BBmathteacher/School-Nexus",
+  "version": "0.6",
+  "stage": "開発中",
+  "publicUrl": "https://bbmathteacher.github.io/School-Nexus/",
+  "updatedAt": "2026-12-09T14:30:00+09:00",
+  "features": [
+    {
+      "id": "mission",
+      "title": "ミッション・ビジョン・目標",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html（v0.5〜0.6）。GitHub Pages「pages build and deployment」成功（run 46760447402, 2026-12-01, b3d104c）"
+    },
+    {
+      "id": "org",
+      "title": "メンバー・組織図",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html。GitHub Pages「pages build and deployment」成功（run 46760447402, 2026-12-01, b3d104c）"
+    },
+    {
+      "id": "projects",
+      "title": "プロジェクト・カンバンボード・担当別タスク",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html。GitHub Pages「pages build and deployment」成功（run 46760447402, 2026-12-01, b3d104c）"
+    },
+    {
+      "id": "schedule",
+      "title": "活動日程・ガントチャート・マイルストーン・年間ロードマップ",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html。GitHub Pages「pages build and deployment」成功（run 46760447402, 2026-12-01, b3d104c）"
+    },
+    {
+      "id": "board",
+      "title": "掲示板・議事録編集・コンディション",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html。GitHub Pages「pages build and deployment」成功（run 46760447402, 2026-12-01, b3d104c）"
+    },
+    {
+      "id": "cloud",
+      "title": "クラウド共有（複数端末・複数人）",
+      "implemented": false,
+      "verified": false,
+      "released": false,
+      "evidence": "Firebase 未使用（端末内保存のみ）"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "cloud",
+      "title": "複数人で共有するためのクラウド保存",
+      "status": "未着手",
+      "priority": "中"
+    },
+    {
+      "id": "tests",
+      "title": "主要フローの自動テスト",
+      "status": "未着手",
+      "priority": "低"
+    }
+  ],
+  "bugs": [],
+  "tests": {
+    "lastRunAt": null,
+    "passed": null,
+    "failed": null,
+    "skipped": null,
+    "source": "リポジトリに自動テストなし"
+  },
+  "deploy": {
+    "status": "success",
+    "at": "2026-12-01T22:31:13Z",
+    "url": "https://bbmathteacher.github.io/School-Nexus/",
+    "source": "GitHub Pages run 46760447402"
+  },
+  "dependencies": [
+    {
+      "app": "BB Education",
+      "status": "implemented",
+      "kind": "ポータルからのリンク（2026-12-09 確認）"
+    },
+    {
+      "app": "Class Discussion",
+      "status": "planned",
+      "kind": "議事録・活動タスクの連携（構想）"
+    }
+  ],
+  "resources": {
+    "firebaseProject": null,
+    "notes": "容量・読み書き回数は Dev Core の Resource Monitor で管理。未取得の値は null"
+  },
+  "handover": "HANDOVER.md"
+}
