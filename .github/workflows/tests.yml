@@ -1,0 +1,23 @@
+name: tests
+# Invented data only: no production project, no secrets. Public repository: no charge.
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - run: npm i --no-save --no-audit --no-fund playwright@1.56.1
+      - run: node tests/save-failure.test.cjs
+        env: {PW_CHANNEL: chrome}
