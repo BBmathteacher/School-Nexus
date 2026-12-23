@@ -5,7 +5,7 @@
   "version": "0.6",
   "stage": "開発中",
   "publicUrl": "https://bbmathteacher.github.io/School-Nexus/",
-  "updatedAt": "2026-12-09T14:30:00+09:00",
+  "updatedAt": "2026-12-24T08:30:00+09:00",
   "features": [
     {
       "id": "mission",
@@ -54,6 +54,14 @@
       "verified": false,
       "released": false,
       "evidence": "Firebase 未使用（端末内保存のみ）"
+    },
+    {
+      "id": "save-failure",
+      "title": "保存できない時の知らせ",
+      "implemented": true,
+      "verified": true,
+      "released": false,
+      "evidence": "合成データでの試験（2026-12-24、tests/ または手元）。本番では未確認"
     }
   ],
   "tasks": [
